@@ -1,16 +1,22 @@
-#include <stdio.h>
+#include <iostream>
+using namespace std;
 
 int main() {
+    int chosen = 7;
     int guess;
 
-    printf("Guess the number between 1 and 10: ");
-    scanf("%d", &guess);
+    for(int i = 0; i < 3; i++) {
 
-    if(guess == 7) {
-        printf("Congratulations! You Win!");
-    }
-    else {
-        printf("Wrong Guess! Try Again.");
+        cout << "Guess the number: ";
+        cin >> guess;
+
+        if(guess == chosen) {
+            cout << "Congratulations! You Win!";
+            break;
+        }
+        else {
+            cout << "Wrong Guess! Try Again!" << endl;
+        }
     }
 
     return 0;
